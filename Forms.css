@@ -1,0 +1,48 @@
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.form-box {
+    width: 350px;
+    background-color: palegoldenrod;
+    border: 2px solid plum;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 10px gold;
+}
+
+.form-box label {
+    color: white;
+    font-weight: bold;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: plum;
+    color: greenyellow;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-box button:hover {
+    background-color: violet;
+}
+.form-box input {
+    background-color: lightblue;
+    color: black;
+}

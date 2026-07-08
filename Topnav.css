@@ -1,0 +1,43 @@
+.topnavdiv {
+    display: flex;              
+    flex-direction: row;
+    justify-content: center;   
+    align-items: center;
+    gap: 15px;                  
+
+    background-color: olive;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.Navlinkdiv {
+    border: 2px solid plum;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: burlywood;
+}
+
+.topnavlink {
+    text-decoration: none;
+    color: aqua;
+    font-weight: bold;
+}
+ .topnavdiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    background-color: olive;
+    padding: 15px;
+
+    border: 2px solid plum;   
+    border-radius: 10px;
+
+    margin-bottom: 20px;      
+}
+
+.Navlinkdiv:hover {
+    background-color: plum;
+}
